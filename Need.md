@@ -9,6 +9,12 @@ Needs are categorized into different types, each of which has different mechanic
 * **Home Needs**: Represent the physical environment required for the Xoonglins to live and feel comfortable.
 
      _Example: A wooden house or a cobblestone structure._
+* **Altitude Needs**: A range of altitude (Y coordinate) the Xoonglin needs to live within.
+
+     _Example: From 64 to 128 meters high._
+* **Biome Needs**: A given set of biomes where the Xoonglin can live comfortably.
+
+     _Example: The mountain biomes._
 
 ## Need lifecycle
 
