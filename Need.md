@@ -15,6 +15,12 @@ Needs are categorized into different types, each of which has different mechanic
 * **Biome Needs**: A given set of biomes where the Xoonglin can live comfortably.
 
      _Example: The mountain biomes._
+* **Fluid Needs**: Some fluids in a given quantity the Xoonglin consumes regularly.
+
+     _Example: Half bucket of water (500mB) per day._
+* **Energy Needs**: The Xoonglin needs some Forge Energy.
+
+     _Example: 50 Forge Energy thrice a day._
 
 ## Need lifecycle
 
