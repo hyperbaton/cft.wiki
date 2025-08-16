@@ -21,6 +21,12 @@ Needs are categorized into different types, each of which has different mechanic
 * **Energy Needs**: The Xoonglin needs some Forge Energy.
 
      _Example: 50 Forge Energy thrice a day._
+* **Lighting Needs**: The Xoonglin likes to have an illuminated environment.
+
+     _Example: Minimum light level of 10._
+* **Social Needs**: The Xooling wants some company (but not too much).
+
+     _Example: Minimum of 10 other Xoonglins of the same class, but not more than 3 of a higher class._
 
 ## Need lifecycle
 
